@@ -1,0 +1,33 @@
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px
+);
+
+$primary: #c48f7d;
+$secondary: #3c4d6c;
+$bg-footer: #1f2126;
+$main-red: #D30404;
+$main-green: #F8F8DB;
+$main-yellow: #FDF4E8;
+$bg-grey: #FAF9FE;
+
+/*BUTTONS*/
+$btn-border-radius:2em;
+
+/*ACCORDION*/
+$accordion-bg: white;
+$accordion-button-bg:$accordion-bg;
+$accordion-button-active-bg: $accordion-bg;
+$accordion-button-focus-border-color:$accordion-bg;
+$accordion-button-focus-box-shadow : 0 0 0 0 rgba(0,0,0,0);
+$accordion-icon-color: $primary;
+$accordion-icon-active-color: $primary;
+$accordion-border-color: $accordion-bg;
+
+/* Content width */
+$content-width: 70%;
+$content-width-mobile: 90%;

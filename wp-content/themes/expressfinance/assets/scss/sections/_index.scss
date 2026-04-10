@@ -1,0 +1,130 @@
+// Section styles for homepage and specific pages
+
+// Footer
+#footer {
+  background: $bg-footer;
+  color: #fff;
+  padding: 3rem 0 1rem;
+
+  a {
+    color: rgba(255,255,255,.7);
+    text-decoration: none;
+
+    &:hover {
+      color: #fff;
+    }
+  }
+}
+
+.footer-main {
+  .container {
+    max-width: 1200px;
+  }
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255,255,255,.1);
+}
+
+.footer-logo {
+  max-height: 40px;
+}
+
+.footer-social {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+
+  a {
+    color: rgba(255,255,255,.7);
+    font-size: 1.2rem;
+
+    &:hover {
+      color: $primary;
+    }
+  }
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  margin-bottom: 2rem;
+
+  @media (max-width: 768px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 480px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.footer-col-title {
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.footer-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-schedule {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,.5);
+  margin: 0;
+}
+
+.footer-legal {
+  border-top: 1px solid rgba(255,255,255,.1);
+  padding-top: 1.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,.5);
+
+  p {
+    margin: 0.25rem 0;
+  }
+}
+
+.footer-copyright {
+  text-align: center;
+  font-size: 0.75rem;
+  color: rgba(255,255,255,.35);
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255,255,255,.05);
+}
+
+// Product summary block
+.product-summary {
+  border-left: 4px solid $primary;
+}
+
+// FAQ section
+.faq-section {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+// CTA block
+.cta-block {
+  margin: 2rem 0;
+}

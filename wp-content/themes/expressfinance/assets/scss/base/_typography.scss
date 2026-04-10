@@ -1,0 +1,12 @@
+h1, h2, h3, h4, h5, h6 {
+  color: $bg-footer;
+}
+
+a {
+  color: $primary;
+  text-decoration: none;
+
+  &:hover {
+    color: darken($primary, 10%);
+  }
+}

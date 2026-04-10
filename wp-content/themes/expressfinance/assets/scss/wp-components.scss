@@ -1,0 +1,71 @@
+// WordPress-specific component styles
+
+// Pagination
+.pagination {
+  justify-content: center;
+}
+
+// Post navigation
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+
+// WP Block styles
+.wp-block-image {
+  margin: 1.5rem 0;
+}
+
+// TOC shortcode
+.toc {
+  background: $bg-grey;
+  border-radius: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+
+  strong {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+  }
+
+  ol {
+    margin: 0;
+    padding-left: 1.25rem;
+  }
+
+  li {
+    margin-bottom: 0.25rem;
+  }
+
+  a {
+    font-size: 0.9rem;
+  }
+}
+
+// Simulator placeholder
+.simulator-placeholder {
+  background: $bg-grey;
+  border: 2px dashed #ccc;
+  border-radius: 1rem;
+  padding: 3rem;
+  text-align: center;
+  color: #999;
+
+  i {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  span {
+    font-weight: 600;
+    display: block;
+  }
+
+  small {
+    display: block;
+    margin-top: 0.25rem;
+  }
+}

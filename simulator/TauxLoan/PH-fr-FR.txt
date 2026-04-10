@@ -1,0 +1,35 @@
+﻿
+<ul>
+<li><strong><span >LTV (quotiteit) &lt;/= 80%&nbsp;; DTI (endettement futur) &lt;/= 40%</span></strong></li>
+<li><strong><span >Formule de taux : taux fixe</span></strong></li>
+<li><strong><span >Reste à vivre de min € 1.400 pour un couple (€ 1.000 pour un isolé)</span></strong></li>
+<li><strong><span >Libre choix d’assurance vie et d’assurance incendie</span></strong></li>
+<li><strong><span >Pas pour les dossiers immeuble de rapport</span></strong></li>
+<li><strong><span >Pas pour les achats à l’étranger</span></strong></li>
+<li><strong><span >Pas pour les prêts à 125%</span></strong></li>
+</ul>
+<p>Valable à partir du 01/01/2023, sous réserve de acceptation.</p>
+
+<strong>Exemple représentatif de calcul de prêt hypothécaire pour un montant de 100.000€: </strong>
+
+Montant emprunté : 100 000 EUR
+Formule : taux fixe
+Durée (mois) : 180
+Taux débiteur annuel* : 3,90%
+
+*Le taux débiteur est le taux réel de l'emprunt hypothécaire. Il est repris sur le tableau d'amortissement. Il ne comprend pas les frais annexes qui détermineront le TAEG final.
+
+Type de remboursement : Mensualité constante
+Montant mensuel : 731,30 EUR
+Prime annuelle assurance incendie pour le bâtiment (prime moyenne, qui varie en fonction du type de bâtiment à assure) : 320 EUR 
+Prime annuelle assurance solde restant dû (prime moyenne, qui varie en fonction de l’âge, comportement fumeur ou non-fumeur, la compagnie d’assurance réserve le droit d’appliquer une surprime en fonction de l’état de santé du client) : 200 EUR
+Frais de dossier : 300 EUR
+Frais d’expertise : 200 EUR
+Frais d’acte hypothécaire : 4535 EUR
+Taux Annuel Effectif Global (T.A.E.G.)** 5,92 %
+
+**Le Taux Annuel Effectif Global (T.A.E.G.) tient compte de tous les frais pour toutes la durée liée au crédit : assurances, frais de notaire, frais de dossier, frais d’expertise, intérêts et capital) 
+Montant total à rembourser (capital + intérêt) : 131.634,00 EUR
+Montant total à rembourser tous frais compris (capital + intérêt + frais) : 144.469,00 EUR
+
+Cette simulation est donnée à titre d'exemple et ne représente en aucun cas une offre. Contactez-nous pour recevoir une simulation de crédit précise.

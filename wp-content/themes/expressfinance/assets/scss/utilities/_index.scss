@@ -1,0 +1,29 @@
+// Utility classes
+
+.text-primary {
+  color: $primary !important;
+}
+
+.bg-primary {
+  background-color: $primary !important;
+}
+
+.btn-primary {
+  background-color: $primary;
+  border-color: $primary;
+
+  &:hover {
+    background-color: darken($primary, 8%);
+    border-color: darken($primary, 8%);
+  }
+}
+
+.btn-danger {
+  background-color: $main-red;
+  border-color: $main-red;
+
+  &:hover {
+    background-color: darken($main-red, 8%);
+    border-color: darken($main-red, 8%);
+  }
+}

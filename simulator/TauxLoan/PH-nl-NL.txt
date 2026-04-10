@@ -1,0 +1,39 @@
+﻿
+<ul>
+<li><strong><span >LTV (quotiteit) &lt;/= 80% ; DTI (toekomstige schuldenlast) &lt;/= 40%;</span></strong></li>
+<li><strong><span >Rente formule: vaste rentevoet</span></strong></li>
+<li><strong><span >Minimaal restbedrag na betaling van alle lasten: min. € 1.400 voor een koppel (€ 1.000 voor een alleenstaande);</span></strong></li>
+<li><strong><span >Vrije keuze van levens- en brandverzekering;</span></strong></li>
+<li><strong><span >Niet voor opbrengsteigendommen;</span></strong></li>
+<li><strong><span >Niet voor aankopen in het buitenland;</span></strong></li>
+<li><strong><span >Niet voor leningen aan 125%.</span></strong></li>
+</ul>
+
+<p>Geldig vanaf 01/01/2023, onder voorbehoud van aanvaarding.</p>
+
+<strong>Representatief voorbeeld van een hypotheekberekening voor een bedrag van € 100.000.</strong>
+
+REPRESENTATIEF VOORBEELD VAN DE BEREKENING VAN HET JKP** (JAARLIJKS KOSTENPERCENTAGE) VAN EEN HYPOTHECAIRE LENING
+Ontleend bedrag: 100 000 EUR 
+Renteformule: vaste rentevoet
+Looptijd (maanden): 180
+Jaarlijkse debetrentevoet*: 3,90%
+
+* De jaarlijkse debetrentevoet * is de reële rentevoet van de hypothecaire lening. Deze wordt op de aflossingstabel weergegeven. Deze rentevoet houdt geen rekening met de diverse kosten verbonden aan de hypothecaire lening die het definitieve jaarlijkse kostenpercentage (JKP) bepalen.
+
+Type terugbetaling: vaste mensualiteiten 
+Bedrag maandaflossing : 731,30 EUR 
+Jaarlijkse premie voor de brandverzekering van het aangekochte pand (het betreft hier in het rekenvoorbeeld een gemiddelde premie, deze kan variëren in functie van het type te verzekeren pand): 320 EUR 
+
+Jaarlijkse premie voor de schuldsaldoverzekering (het betreft hier in het rekenvoorbeeld een gemiddelde premie, deze kan variëren in functie van de leeftijd, de gezondheidstoestand, of men al dan niet roker is, de verzekeringsmaatschappij houdt voorbehoud om eventueel een bijpremie toe te passen of zelfs dekking te weigeren in functie van de gezondheidstoestand van de kandidaat verzekeringsnemer): 200 EUR 
+Dossierkosten eigen aan de kredietinstelling: 300 EUR 
+De kosten voor de schatting van het aan te kopen pand: 200 EUR 
+Aktekosten voor de hypothecaire lening: 4.535 EUR 
+JAARLIJKS KOSTENPERCENTAGE (J.K.P.)** 5,92 % 
+
+**het JAARLIJKS KOSTENPERCENTAGE (J.K.P.)** houdt dus rekening met al de kosten die gedurende de volledige looptijd aan de hypothecaire lening verbonden zijn: de verzekeringen, de kosten voor de notariële akte, de dossierkosten eigen aan de kredietinstelling, de kosten voor de schatter, de te betalen interesten en het terug te betalen ontleende kapitaal).
+
+Totaal terug te betalen bedrag (het ontleend kapitaal + de interesten): 131.634,00 EUR 
+Totaal terug te betalen bedrag met inbegrip van de verbonden kosten (het ontleend kapitaal + de interesten + de verbonden kosten): 144.469,00 EUR
+
+Deze simulatie wordt uitsluitend ter informatieve titel weergegeven en is geen bindend voorstel. Gelieve met ons contact op te nemen voor een gepersonaliseerde simulatie.
